@@ -1,0 +1,17 @@
+{
+  "laptop": {
+    "name": "Laptop",
+    "price": 75000,
+    "currency": "NPR"
+  },
+  "phone": {
+    "name": "Smartphone",
+    "price": 35000,
+    "currency": "NPR"
+  },
+  "headphones": {
+    "name": "Wireless Headphones",
+    "price": 4500,
+    "currency": "NPR"
+  }
+}
